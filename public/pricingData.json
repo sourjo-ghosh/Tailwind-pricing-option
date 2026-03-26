@@ -1,0 +1,86 @@
+[
+  {
+    "id": 101,
+    "name": "Basic",
+    "price": 0,
+    "billing": "month",
+    "path": "/pricing/101",
+    "description": "For individuals getting started",
+    "popular": false,
+    "features": [
+      "1 Project",
+      "Basic Analytics",
+      "Community Support",
+      "1GB Storage",
+      "Single User"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Starter",
+    "price": 9,
+    "billing": "month",
+    "path": "/pricing/102",
+    "description": "Best for small projects",
+    "popular": false,
+    "features": [
+      "5 Projects",
+      "Advanced Analytics",
+      "Email Support",
+      "10GB Storage",
+      "Up to 3 Users"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Pro",
+    "price": 29,
+    "billing": "month",
+    "path": "/pricing/103",
+    "description": "For growing businesses",
+    "popular": true,
+    "features": [
+      "Unlimited Projects",
+      "Full Analytics Dashboard",
+      "Priority Support",
+      "100GB Storage",
+      "Up to 10 Users",
+      "API Access"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Business",
+    "price": 79,
+    "billing": "month",
+    "path": "/pricing/104",
+    "description": "For teams and scaling startups",
+    "popular": false,
+    "features": [
+      "Unlimited Projects",
+      "Advanced Reporting",
+      "24/7 Support",
+      "500GB Storage",
+      "Unlimited Users",
+      "API Access",
+      "Team Collaboration Tools"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Enterprise",
+    "price": "Custom",
+    "billing": "custom",
+    "path": "/pricing/105",
+    "description": "Custom solutions for large companies",
+    "popular": false,
+    "features": [
+      "Everything in Business",
+      "Dedicated Account Manager",
+      "Custom Integrations",
+      "Unlimited Storage",
+      "SLA Guarantee",
+      "Advanced Security & Compliance"
+    ]
+  }
+]
